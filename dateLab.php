@@ -4,6 +4,7 @@
 
     function showNow(){
         $now = time();
-        echo("$now\n");
+        echo("Raw timestamp: $now\n");
+        echo("Formatted date: " . date("jS \of F Y h:i:s A", $now) . "\n");
     }
 ?>
